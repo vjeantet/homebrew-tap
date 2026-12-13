@@ -1,6 +1,6 @@
 cask "pepito" do
-  version "26.77"
-  sha256 "d8d3d425ec6c296af58566054eaecf3cb4e5799be803b819841383bfb9524c73"
+  version "26.78"
+  sha256 "a722cacfa47139febfd46f1037eb5eda3805fe4bbc834aee499bed0bf8bb41fb"
 
   url "https://github.com/vjeantet/pepito-releases/releases/download/v#{version}/pepito.dmg"
   name "pepito"
